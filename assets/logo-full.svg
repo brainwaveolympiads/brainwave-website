@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 230" role="img" aria-label="Brainwave Foundation Olympiads">
+
+  <!-- === BRAIN ICON (centered) === -->
+  <!-- White background -->
+  <circle cx="110" cy="72" r="58" fill="white"/>
+
+  <!-- Left hemisphere: organic brain -->
+  <path d="M110 26
+    C102 25, 92 27, 85 33
+    C77 39, 73 49, 74 59
+    C75 69, 71 77, 76 84
+    C81 91, 90 95, 110 93"
+    fill="none" stroke="#1456B0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Brain folds left -->
+  <path d="M92 29 C84 36, 80 46, 83 56"
+    fill="none" stroke="#1456B0" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M73 62 C71 70, 74 79, 80 84"
+    fill="none" stroke="#1456B0" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M105 26 C100 33, 98 42, 101 52 C104 61, 101 69, 103 78"
+    fill="none" stroke="#1456B0" stroke-width="1.9" stroke-linecap="round"/>
+
+  <!-- Brain stem -->
+  <path d="M106 93 C106 100, 110 103, 110 103"
+    fill="none" stroke="#1456B0" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M114 93 C114 100, 110 103, 110 103"
+    fill="none" stroke="#1456B0" stroke-width="2.8" stroke-linecap="round"/>
+
+  <!-- Right hemisphere: neural network -->
+  <path d="M110 26
+    C118 25, 128 27, 135 33
+    C143 39, 147 49, 146 59
+    C145 69, 149 77, 144 84
+    C139 91, 130 95, 110 93"
+    fill="none" stroke="#1456B0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Network nodes -->
+  <circle cx="124" cy="35" r="3.5" fill="#1456B0"/>
+  <circle cx="140" cy="52" r="3.5" fill="#1456B0"/>
+  <circle cx="138" cy="70" r="3.5" fill="#1456B0"/>
+  <circle cx="126" cy="86" r="3.5" fill="#1456B0"/>
+  <circle cx="117" cy="58" r="3.5" fill="#1456B0"/>
+
+  <!-- Network lines -->
+  <line x1="124" y1="35" x2="140" y2="52" stroke="#1456B0" stroke-width="1.7"/>
+  <line x1="140" y1="52" x2="138" y2="70" stroke="#1456B0" stroke-width="1.7"/>
+  <line x1="138" y1="70" x2="126" y2="86" stroke="#1456B0" stroke-width="1.7"/>
+  <line x1="124" y1="35" x2="117" y2="58" stroke="#1456B0" stroke-width="1.7"/>
+  <line x1="117" y1="58" x2="138" y2="70" stroke="#1456B0" stroke-width="1.7"/>
+  <line x1="124" y1="35" x2="138" y2="70" stroke="#1456B0" stroke-width="1.7"/>
+  <line x1="117" y1="58" x2="126" y2="86" stroke="#1456B0" stroke-width="1.7"/>
+
+  <!-- Center dividing line -->
+  <line x1="110" y1="26" x2="110" y2="93" stroke="#1456B0" stroke-width="2.2"/>
+
+  <!-- === TEXT === -->
+  <!-- BRAINWAVE -->
+  <text x="110" y="140" text-anchor="middle"
+    font-family="Arial Black, Impact, sans-serif"
+    font-weight="900" font-size="28" fill="#1456B0" letter-spacing="3">BRAINWAVE</text>
+
+  <!-- Dashes + FOUNDATION -->
+  <line x1="24" y1="155" x2="68" y2="155" stroke="#1456B0" stroke-width="2"/>
+  <text x="110" y="160" text-anchor="middle"
+    font-family="Arial, Helvetica, sans-serif"
+    font-weight="600" font-size="13" fill="#1456B0" letter-spacing="4">FOUNDATION</text>
+  <line x1="152" y1="155" x2="196" y2="155" stroke="#1456B0" stroke-width="2"/>
+
+  <!-- OLYMPIAD -->
+  <text x="110" y="185" text-anchor="middle"
+    font-family="Arial, Helvetica, sans-serif"
+    font-weight="500" font-size="16" fill="#1456B0" letter-spacing="6">OLYMPIAD</text>
+
+</svg>

@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Block dev / build artifacts
+Disallow: /graphify-out/
+Disallow: /.claude/
+Disallow: /memory/
+
+Sitemap: https://brainwaveolympiads.in/sitemap.xml

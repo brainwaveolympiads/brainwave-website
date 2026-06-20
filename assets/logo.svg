@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" role="img" aria-label="Brainwave Foundation Olympiads">
+  <defs>
+    <style>
+      .stroke { fill: none; stroke: #1456B0; stroke-linecap: round; stroke-linejoin: round; }
+      .thick { stroke-width: 6; }
+      .med { stroke-width: 4.5; }
+      .thin { stroke-width: 3.5; }
+      .node { fill: #1456B0; }
+      .link { stroke: #1456B0; stroke-width: 3; fill: none; stroke-linecap: round; }
+    </style>
+  </defs>
+
+  <!-- ========== LEFT HEMISPHERE: anatomical folds ========== -->
+  <!-- Outer brain shape left -->
+  <path class="stroke thick" d="
+    M100 16
+    C 86 14, 70 16, 56 24
+    C 42 32, 30 46, 26 62
+    C 22 78, 24 92, 22 104
+    C 20 116, 26 130, 38 140
+    C 50 150, 70 154, 90 150
+    C 96 149, 100 148, 100 148
+  "/>
+
+  <!-- Top fold left -->
+  <path class="stroke med" d="
+    M 82 22
+    C 70 30, 64 42, 70 52
+    C 76 60, 72 66, 62 64
+  "/>
+
+  <!-- Middle fold left (S-curve) -->
+  <path class="stroke med" d="
+    M 96 50
+    C 86 58, 74 62, 64 60
+    C 54 58, 46 64, 50 74
+    C 54 84, 70 86, 80 80
+    C 90 74, 96 80, 92 92
+  "/>
+
+  <!-- Lower fold left -->
+  <path class="stroke med" d="
+    M 48 96
+    C 38 100, 30 110, 38 120
+    C 46 130, 64 132, 78 126
+    C 88 122, 94 128, 90 138
+  "/>
+
+  <!-- Bottom small loop -->
+  <path class="stroke thin" d="
+    M 60 138
+    C 56 144, 64 148, 72 144
+  "/>
+
+  <!-- ========== CENTER DIVIDER ========== -->
+  <line class="stroke thick" x1="100" y1="16" x2="100" y2="150"/>
+
+  <!-- ========== BRAIN STEM (bottom center) ========== -->
+  <path class="stroke thick" d="
+    M 90 150
+    C 92 158, 96 164, 100 166
+    C 104 164, 108 158, 110 150
+  "/>
+
+  <!-- ========== RIGHT HEMISPHERE: outer shape ========== -->
+  <path class="stroke thick" d="
+    M 100 16
+    C 114 14, 130 16, 144 24
+    C 158 32, 170 46, 174 62
+    C 178 78, 176 92, 178 104
+    C 180 116, 174 130, 162 140
+    C 150 150, 130 154, 110 150
+    C 104 149, 100 148, 100 148
+  "/>
+
+  <!-- ========== NEURAL NETWORK ========== -->
+  <!-- Connection lines (drawn first so nodes sit on top) -->
+  <line class="link" x1="124" y1="36" x2="148" y2="50"/>
+  <line class="link" x1="148" y1="50" x2="162" y2="74"/>
+  <line class="link" x1="162" y1="74" x2="158" y2="102"/>
+  <line class="link" x1="158" y1="102" x2="138" y2="124"/>
+  <line class="link" x1="138" y1="124" x2="116" y2="134"/>
+  <line class="link" x1="124" y1="36" x2="118" y2="60"/>
+  <line class="link" x1="118" y1="60" x2="148" y2="50"/>
+  <line class="link" x1="118" y1="60" x2="140" y2="86"/>
+  <line class="link" x1="140" y1="86" x2="162" y2="74"/>
+  <line class="link" x1="140" y1="86" x2="158" y2="102"/>
+  <line class="link" x1="140" y1="86" x2="138" y2="124"/>
+  <line class="link" x1="140" y1="86" x2="116" y2="134"/>
+  <line class="link" x1="118" y1="60" x2="116" y2="134"/>
+  <line class="link" x1="124" y1="36" x2="140" y2="86"/>
+
+  <!-- Nodes -->
+  <circle class="node" cx="124" cy="36" r="6"/>
+  <circle class="node" cx="148" cy="50" r="6"/>
+  <circle class="node" cx="162" cy="74" r="6"/>
+  <circle class="node" cx="118" cy="60" r="6"/>
+  <circle class="node" cx="140" cy="86" r="7"/>
+  <circle class="node" cx="158" cy="102" r="6"/>
+  <circle class="node" cx="138" cy="124" r="6"/>
+  <circle class="node" cx="116" cy="134" r="6"/>
+</svg>

@@ -1,0 +1,11 @@
+# Clean URLs — strip .html
+/index.html        /             301
+/olympiad.html     /olympiad     301
+/schools.html      /schools      301
+/parents.html      /parents      301
+/about.html        /about        301
+
+# Hide dev folders
+/.claude/*         /             302
+/memory/*          /             302
+/graphify-out/*    /             302
