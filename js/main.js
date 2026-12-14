@@ -215,12 +215,31 @@
     });
   }
 
-  // ----- Form: prevent default + show toast -----
-  document.querySelectorAll('form[data-mock]').forEach(form => {
+  // ----- Contact form: open WhatsApp with the message pre-filled -----
+  // The site has no backend: the visitor still has to press Send inside WhatsApp.
+  document.querySelectorAll('form[data-whatsapp]').forEach(form => {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
-      showToast('Thanks — our team will reach out within 24 hours.');
-      form.reset();
+      const val = (name) => form.elements[name].value.trim();
+      const text = [
+        'New enquiry from brainwaveolympiads.in',
+        'Name: ' + val('name'),
+        'I am: ' + val('reason'),
+        'Phone: ' + val('phone'),
+        'Email: ' + val('email'),
+        '',
+        val('message')
+      ].join('\n');
+      const url = 'https://wa.me/' + form.dataset.whatsapp + '?text=' + encodeURIComponent(text);
+
+      // The form is not reset, so nothing is lost if WhatsApp does not open.
+      const win = window.open(url, '_blank');
+      if (win) {
+        win.opener = null;
+        showToast('Opening WhatsApp. Press Send there to reach us.');
+      } else {
+        window.location.href = url;
+      }
     });
   });
 
