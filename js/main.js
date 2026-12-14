@@ -29,10 +29,11 @@
       });
     }
 
-    const here = (window.location.pathname.split('/').pop() || 'index.html').toLowerCase();
+    // Live URLs have no ".html" (see _redirects), so compare page names without it.
+    const pageName = (path) => (path.split('/').pop() || 'index').toLowerCase().replace(/\.html$/, '');
+    const here = pageName(window.location.pathname);
     nav.querySelectorAll('.nav-link').forEach(link => {
-      const href = (link.getAttribute('href') || '').toLowerCase();
-      if (href && (href === here || (here === '' && href === 'index.html'))) {
+      if (pageName(link.getAttribute('href') || '') === here) {
         link.classList.add('is-active');
       }
     });
@@ -151,16 +152,20 @@
       if (cls <= 8) return 200;
       return 250;
     };
-    // Free subject offer: 3→4 (pay for 3, get 4), 5→7 (pay for 5, get 7)
+    // Free subject offer: pay for 3, get 4. Pay for 5, get 7.
     const billableFor = (subjects) => {
       if (subjects === 4) return 3;
-      if (subjects === 6) return 5;
-      if (subjects === 7) return 5;
+      if (subjects > 5) return 5;
       return subjects;
     };
+    // Nursery to Class 2 have four subjects: Maths, Science, English, Drawing.
+    const maxSubjectsFor = (cls) => (cls <= 2 ? 4 : 7);
     const freeBanner = document.getElementById('free-banner');
     const updateCalc = () => {
       const cls = parseInt(calcClass.value, 10);
+      const max = maxSubjectsFor(cls);
+      Array.from(calcSubjects.options).forEach(o => { o.disabled = Number(o.value) > max; });
+      if (Number(calcSubjects.value) > max) calcSubjects.value = String(max);
       const subjects = parseInt(calcSubjects.value, 10) || 1;
       const billable = billableFor(subjects);
       const perSubject = feeForClass(cls);
@@ -174,12 +179,12 @@
         calcRoiEl.textContent = ratio.toLocaleString('en-IN') + '×';
       }
       if (freeBanner) {
-        if (savings > 0) {
-          freeBanner.textContent = 'Free-subject offer applied · saved ₹' + savings.toLocaleString('en-IN') + ' on your enrolment';
-          freeBanner.style.display = 'block';
-        } else {
-          freeBanner.style.display = 'none';
-        }
+        const extra = subjects === 3 ? '1 more subject' : (subjects === 5 && max === 7 ? '2 more subjects' : '');
+        let note = '';
+        if (savings > 0) note = 'Free-subject offer applied · saved ₹' + savings.toLocaleString('en-IN') + ' on your enrolment';
+        else if (extra) note = 'Free-subject offer: you can add ' + extra + ' at no extra fee';
+        freeBanner.textContent = note;
+        freeBanner.style.display = note ? 'block' : 'none';
       }
     };
     calcClass.addEventListener('change', updateCalc);

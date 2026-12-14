@@ -89,10 +89,10 @@ window.drillData = {
       ],
       questions: [
         { q: 'Derivative of x³ + 2x² − 5x + 1 is?', opts: ['3x² + 4x − 5', '3x² + 2x − 5', 'x² + 4x − 5', '3x² + 4x'], correct: 0 },
-        { q: '∫ 2x dx = ?', opts: ['x² + C', '2x² + C', 'x²/2 + C', '2', '2'], correct: 0 },
+        { q: '∫ 2x dx = ?', opts: ['x² + C', '2x² + C', 'x²/2 + C', '2'], correct: 0 },
         { q: 'If A is a 3×3 matrix with |A| = 5, then |2A| = ?', opts: ['10', '20', '40', '5'], correct: 2 },
         { q: 'lim (x→0) sin(x)/x = ?', opts: ['0', '1', '∞', 'Undefined'], correct: 1 },
-        { q: 'Probability of drawing a king from a standard 52-card deck?', opts: ['1/13', '1/4', '4/52', '1/13 and 4/52'], correct: 3 }
+        { q: 'Probability of drawing a king from a standard 52-card deck?', opts: ['1/52', '1/4', '1/26', '1/13'], correct: 3 }
       ]
     }
   },
@@ -110,7 +110,7 @@ window.drillData = {
       questions: [
         { q: 'Which of these is a living thing?', opts: ['Stone', 'Plant', 'Pencil', 'Cup'], correct: 1 },
         { q: 'We use which sense to know if food is sweet?', opts: ['Sight', 'Smell', 'Taste', 'Touch'], correct: 2 },
-        { q: 'Which animal gives us milk?', opts: ['Dog', 'Cow', 'Cat', 'Goat and Cow'], correct: 3 },
+        { q: 'Which animal gives us milk?', opts: ['Dog', 'Cow', 'Cat', 'Lion'], correct: 1 },
         { q: 'In which season do we wear warm clothes?', opts: ['Summer', 'Monsoon', 'Winter', 'Spring'], correct: 2 }
       ]
     },
@@ -467,7 +467,7 @@ window.drillData = {
         'Basic codes and ciphers'
       ],
       questions: [
-        { q: 'If MAN = 13, then SHE = ?', opts: ['25', '27', '29', '33'], correct: 1 },
+        { q: 'If CAT = 24 (A=1, B=2, ... added up), then SHE = ?', opts: ['27', '29', '32', '33'], correct: 2 },
         { q: 'Which number completes: 2, 4, 8, 16, ?', opts: ['24', '30', '32', '36'], correct: 2 },
         { q: 'Bird is to sky as fish is to?', opts: ['Land', 'Tree', 'Water', 'Cage'], correct: 2 }
       ]
@@ -513,7 +513,7 @@ window.drillData = {
       ],
       questions: [
         { q: 'Statement: All artists are creative. Pia is creative. Conclusion?', opts: ['Pia is an artist', 'Pia may or may not be an artist', 'Pia is not an artist', 'Cannot say'], correct: 1 },
-        { q: 'If CODE = 36 (sum of A=1,B=2..), what does HOPE equal?', opts: ['40', '42', '46', '48'], correct: 2 },
+        { q: 'If CODE = 27 (A=1, B=2, ... added up), what does HOPE equal?', opts: ['40', '42', '44', '48'], correct: 2 },
         { q: 'Three friends rank 1st, 2nd, 3rd. A is not last. B is not first. C is between. Order?', opts: ['A, C, B', 'B, C, A', 'A, B, C', 'B, A, C'], correct: 0 }
       ]
     }
